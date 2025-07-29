@@ -10,12 +10,10 @@
 </td>
     <td>
       <img width="345" height="265" alt="image1" src="https://github.com/user-attachments/assets/b89b7b35-dba1-4d3b-861a-11801f9787ac" /><br><br>
-      <img width="345" height="135" alt="image2" src="https://github.com/user-attachments/assets/3c65eb55-31f9-4f85-9108-0a3eeb3317ad" />
+      <img width="345" height="315" alt="image2" src="https://github.com/user-attachments/assets/ea8433e5-0f55-4c04-a932-07321a031400" />
     </td>
   </tr>
 </table>
-
-
 
 
 
