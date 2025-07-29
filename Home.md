@@ -3,7 +3,7 @@
     <td>
 
 > [!CAUTION]  
-> There is currently an issue with this asset on FAB, where I am completely unable to update it or make any changes.  <br><br>
+> FAB is experiencing an issue where I am unable to update this asset or make any changes.  <br><br>
 > I have been in contact with Epic but unfortunately there is no ETA on when it will be fixed  <br><br>
 > Please feel free to reach out for any assistance.
 
